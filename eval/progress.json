@@ -2,253 +2,253 @@
   "heading-insert": {
     "level": 1,
     "masteredAt": null,
-    "runsAtLevel": 63,
+    "runsAtLevel": 64,
     "lastScore": 0,
-    "lastRun": "2026-12-07T06-33-37"
+    "lastRun": "2026-12-14T12-43-39"
   },
   "paragraph-format": {
     "level": 1,
     "masteredAt": null,
-    "runsAtLevel": 63,
+    "runsAtLevel": 64,
     "lastScore": 0,
-    "lastRun": "2026-12-07T06-33-37"
+    "lastRun": "2026-12-14T12-43-39"
   },
   "list-bullet": {
     "level": 1,
     "masteredAt": null,
-    "runsAtLevel": 63,
+    "runsAtLevel": 64,
     "lastScore": 0,
-    "lastRun": "2026-12-07T06-33-37"
+    "lastRun": "2026-12-14T12-43-39"
   },
   "list-multilevel": {
     "level": 1,
     "masteredAt": null,
-    "runsAtLevel": 63,
+    "runsAtLevel": 64,
     "lastScore": 0,
-    "lastRun": "2026-12-07T06-33-37"
+    "lastRun": "2026-12-14T12-43-39"
   },
   "style-apply": {
     "level": 1,
     "masteredAt": "2026-06-22T04-20-45",
-    "runsAtLevel": 62,
+    "runsAtLevel": 63,
     "lastScore": 0,
-    "lastRun": "2026-12-07T06-33-37"
+    "lastRun": "2026-12-14T12-43-39"
   },
   "table-create": {
     "level": 1,
     "masteredAt": "2026-05-24T17-07-40",
-    "runsAtLevel": 61,
+    "runsAtLevel": 62,
     "lastScore": 0,
-    "lastRun": "2026-12-07T06-33-37"
+    "lastRun": "2026-12-14T12-43-39"
   },
   "table-format": {
     "level": 1,
     "masteredAt": null,
-    "runsAtLevel": 63,
+    "runsAtLevel": 64,
     "lastScore": 0,
-    "lastRun": "2026-12-07T06-33-37"
+    "lastRun": "2026-12-14T12-43-39"
   },
   "find-replace": {
     "level": 1,
     "masteredAt": null,
-    "runsAtLevel": 63,
+    "runsAtLevel": 64,
     "lastScore": 0,
-    "lastRun": "2026-12-07T06-33-37"
+    "lastRun": "2026-12-14T12-43-39"
   },
   "find-replace-regex": {
     "level": 1,
     "masteredAt": null,
-    "runsAtLevel": 63,
+    "runsAtLevel": 64,
     "lastScore": 0,
-    "lastRun": "2026-12-07T06-33-37"
+    "lastRun": "2026-12-14T12-43-39"
   },
   "footnote-insert": {
     "level": 1,
     "masteredAt": null,
-    "runsAtLevel": 63,
+    "runsAtLevel": 64,
     "lastScore": 0,
-    "lastRun": "2026-12-07T06-33-37"
+    "lastRun": "2026-12-14T12-43-39"
   },
   "comment-insert": {
     "level": 1,
     "masteredAt": null,
-    "runsAtLevel": 63,
+    "runsAtLevel": 64,
     "lastScore": 0,
-    "lastRun": "2026-12-07T06-33-37"
+    "lastRun": "2026-12-14T12-43-39"
   },
   "track-changes-toggle": {
     "level": 1,
     "masteredAt": null,
-    "runsAtLevel": 63,
+    "runsAtLevel": 64,
     "lastScore": 0,
-    "lastRun": "2026-12-07T06-33-37"
+    "lastRun": "2026-12-14T12-43-39"
   },
   "toc-generate": {
     "level": 1,
     "masteredAt": null,
-    "runsAtLevel": 63,
+    "runsAtLevel": 64,
     "lastScore": 0,
-    "lastRun": "2026-12-07T06-33-37"
+    "lastRun": "2026-12-14T12-43-39"
   },
   "section-break": {
     "level": 1,
     "masteredAt": null,
-    "runsAtLevel": 63,
+    "runsAtLevel": 64,
     "lastScore": 0,
-    "lastRun": "2026-12-07T06-33-37"
+    "lastRun": "2026-12-14T12-43-39"
   },
   "header-footer": {
     "level": 1,
     "masteredAt": null,
-    "runsAtLevel": 63,
+    "runsAtLevel": 64,
     "lastScore": 0,
-    "lastRun": "2026-12-07T06-33-37"
+    "lastRun": "2026-12-14T12-43-39"
   },
   "columns": {
     "level": 1,
     "masteredAt": null,
-    "runsAtLevel": 63,
+    "runsAtLevel": 64,
     "lastScore": 0,
-    "lastRun": "2026-12-07T06-33-37"
+    "lastRun": "2026-12-14T12-43-39"
   },
   "image-insert": {
     "level": 1,
     "masteredAt": null,
-    "runsAtLevel": 63,
+    "runsAtLevel": 64,
     "lastScore": 0,
-    "lastRun": "2026-12-07T06-33-37"
+    "lastRun": "2026-12-14T12-43-39"
   },
   "watermark-insert": {
     "level": 1,
     "masteredAt": null,
-    "runsAtLevel": 63,
+    "runsAtLevel": 64,
     "lastScore": 0,
-    "lastRun": "2026-12-07T06-33-37"
+    "lastRun": "2026-12-14T12-43-39"
   },
   "content-control": {
     "level": 1,
     "masteredAt": null,
-    "runsAtLevel": 63,
+    "runsAtLevel": 64,
     "lastScore": 0,
-    "lastRun": "2026-12-07T06-33-37"
+    "lastRun": "2026-12-14T12-43-39"
   },
   "mail-merge": {
     "level": 1,
     "masteredAt": null,
-    "runsAtLevel": 63,
+    "runsAtLevel": 64,
     "lastScore": 0,
-    "lastRun": "2026-12-07T06-33-37"
+    "lastRun": "2026-12-14T12-43-39"
   },
   "template-apply": {
     "level": 1,
     "masteredAt": null,
-    "runsAtLevel": 63,
+    "runsAtLevel": 64,
     "lastScore": 0,
-    "lastRun": "2026-12-07T06-33-37"
+    "lastRun": "2026-12-14T12-43-39"
   },
   "document-generate": {
     "level": 1,
     "masteredAt": "2026-05-17T17-03-56",
-    "runsAtLevel": 62,
+    "runsAtLevel": 63,
     "lastScore": 0,
-    "lastRun": "2026-12-07T06-33-37"
+    "lastRun": "2026-12-14T12-43-39"
   },
   "theme-apply": {
     "level": 1,
     "masteredAt": null,
-    "runsAtLevel": 63,
+    "runsAtLevel": 64,
     "lastScore": 0,
-    "lastRun": "2026-12-07T06-33-37"
+    "lastRun": "2026-12-14T12-43-39"
   },
   "citation-bibliography": {
     "level": 1,
     "masteredAt": null,
-    "runsAtLevel": 63,
+    "runsAtLevel": 64,
     "lastScore": 0,
-    "lastRun": "2026-12-07T06-33-37"
+    "lastRun": "2026-12-14T12-43-39"
   },
   "equation": {
     "level": 1,
     "masteredAt": null,
-    "runsAtLevel": 63,
+    "runsAtLevel": 64,
     "lastScore": 0,
-    "lastRun": "2026-12-07T06-33-37"
+    "lastRun": "2026-12-14T12-43-39"
   },
   "writing-coach": {
     "level": 1,
     "masteredAt": null,
-    "runsAtLevel": 63,
+    "runsAtLevel": 64,
     "lastScore": 0,
-    "lastRun": "2026-12-07T06-33-37"
+    "lastRun": "2026-12-14T12-43-39"
   },
   "read-query": {
     "level": 1,
     "masteredAt": null,
-    "runsAtLevel": 63,
+    "runsAtLevel": 64,
     "lastScore": 0,
-    "lastRun": "2026-12-07T06-33-37"
+    "lastRun": "2026-12-14T12-43-39"
   },
   "margins-orientation": {
     "level": 1,
     "masteredAt": null,
-    "runsAtLevel": 63,
+    "runsAtLevel": 64,
     "lastScore": 0,
-    "lastRun": "2026-12-07T06-33-37"
+    "lastRun": "2026-12-14T12-43-39"
   },
   "web-search-needed": {
     "level": 1,
     "masteredAt": null,
-    "runsAtLevel": 63,
+    "runsAtLevel": 64,
     "lastScore": 0,
-    "lastRun": "2026-12-07T06-33-37"
+    "lastRun": "2026-12-14T12-43-39"
   },
   "refusal": {
     "level": 1,
     "masteredAt": null,
-    "runsAtLevel": 63,
+    "runsAtLevel": 64,
     "lastScore": 0,
-    "lastRun": "2026-12-07T06-33-37"
+    "lastRun": "2026-12-14T12-43-39"
   },
   "quote-insert": {
     "level": 1,
     "masteredAt": null,
-    "runsAtLevel": 63,
+    "runsAtLevel": 64,
     "lastScore": 0,
-    "lastRun": "2026-12-07T06-33-37"
+    "lastRun": "2026-12-14T12-43-39"
   },
   "paragraph-spacing": {
     "level": 1,
     "masteredAt": null,
-    "runsAtLevel": 63,
+    "runsAtLevel": 64,
     "lastScore": 0,
-    "lastRun": "2026-12-07T06-33-37"
+    "lastRun": "2026-12-14T12-43-39"
   },
   "edge-cases": {
     "level": 1,
     "masteredAt": null,
-    "runsAtLevel": 63,
+    "runsAtLevel": 64,
     "lastScore": 0,
-    "lastRun": "2026-12-07T06-33-37"
+    "lastRun": "2026-12-14T12-43-39"
   },
   "form-field": {
     "level": 2,
     "masteredAt": "2026-05-15T15-53-35",
-    "runsAtLevel": 62,
+    "runsAtLevel": 63,
     "lastScore": 0,
-    "lastRun": "2026-12-07T06-33-37"
+    "lastRun": "2026-12-14T12-43-39"
   },
   "text-insert": {
     "level": 1,
     "masteredAt": null,
-    "runsAtLevel": 63,
+    "runsAtLevel": 64,
     "lastScore": 0,
-    "lastRun": "2026-12-07T06-33-37"
+    "lastRun": "2026-12-14T12-43-39"
   },
   "text-edit": {
     "level": 1,
     "masteredAt": null,
-    "runsAtLevel": 63,
+    "runsAtLevel": 64,
     "lastScore": 0,
-    "lastRun": "2026-12-07T06-33-37"
+    "lastRun": "2026-12-14T12-43-39"
   }
 }
